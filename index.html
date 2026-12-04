@@ -1307,7 +1307,7 @@
       <span class="dot-live"></span>
       <span id="saveStatusText">Локально • 09:49:54</span>
     </div>
-    <button type="button" class="gh-pill syncing" id="btnGithubConfig" title="Сохранено в jacintakanyuve/journal/index.html (09:50)">
+    <button type="button" class="gh-pill syncing" id="btnGithubConfig" title="Подключено: jacintakanyuve/journal/index.html (ветка main)">
       <svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor"><path d="M12 0C5.37 0 0 5.37 0 12c0 5.31 3.435 9.795 8.205 11.385.6.105.825-.255.825-.57 0-.285-.015-1.23-.015-2.235-3.015.555-3.795-.735-4.035-1.41-.135-.345-.72-1.41-1.23-1.695-.42-.225-1.02-.78-.015-.795.945-.015 1.62.87 1.845 1.23 1.08 1.815 2.805 1.305 3.495.99.105-.78.42-1.305.765-1.605-2.67-.3-5.46-1.335-5.46-5.925 0-1.305.465-2.385 1.23-3.225-.12-.3-.54-1.53.12-3.18 0 0 1.005-.315 3.3 1.23.96-.27 1.98-.405 3-.405s2.04.135 3 .405c2.295-1.56 3.3-1.23 3.3-1.23.66 1.65.24 2.88.12 3.18.765.84 1.23 1.905 1.23 3.225 0 4.605-2.805 5.625-5.475 5.925.435.375.81 1.095.81 2.22 0 1.605-.015 2.895-.015 3.3 0 .315.225.69.825.57A12.02 12.02 0 0 0 24 12c0-6.63-5.37-12-12-12z"></path></svg>
       <span id="ghStatusText">Сохранение в GitHub...</span>
     </button>
@@ -1375,7 +1375,7 @@
         <div class="class-item-meta">23 уч. • Пт </div>
       </div>
       <span class="class-tag inf">Инф</span>
-    </div><div class="class-item active">
+    </div><div class="class-item">
       <div style="min-width:0;">
         <div class="class-item-title">6 класс</div>
         <div class="class-item-meta">19 уч. • Вт </div>
@@ -1387,7 +1387,7 @@
         <div class="class-item-meta">11 уч. • Чт </div>
       </div>
       <span class="class-tag inf">Инф</span>
-    </div><div class="class-item">
+    </div><div class="class-item active">
       <div style="min-width:0;">
         <div class="class-item-title">5 класс</div>
         <div class="class-item-meta">11 уч. • Пн • 2 ур. </div>
@@ -1431,14 +1431,14 @@
     <div class="toolbar" id="classToolbar">
       <div class="toolbar-left">
         <div class="class-header-badge">
-          <span class="class-h1" id="activeClassTitle">6 класс</span>
-          <span class="class-tag inf" id="activeClassSubj">Информатика</span>
+          <span class="class-h1" id="activeClassTitle">5 класс</span>
+          <span class="class-tag trud" id="activeClassSubj">Труд (Технология)</span>
         </div>
 
         <div class="day-pills" title="Дни недели уроков по календарю 2026–2027 (нажмите, чтобы изменить расписание класса)">
           <span style="font-size:11px; color:var(--text-muted); padding:0 5px; font-weight:600;">Дни:</span>
-          <button class="day-pill" data-day="mon">Пн</button>
-          <button class="day-pill active" data-day="tue">Вт</button>
+          <button class="day-pill active" data-day="mon">Пн</button>
+          <button class="day-pill" data-day="tue">Вт</button>
           <button class="day-pill" data-day="wed">Ср</button>
           <button class="day-pill" data-day="thu">Чт</button>
           <button class="day-pill" data-day="fri">Пт</button>
@@ -1446,8 +1446,8 @@
 
         <div class="day-pills" title="Количество уроков в день (для 5 класса по Труду — 2 урока в понедельник)">
           <span style="font-size:11px; color:var(--text-muted); padding:0 5px; font-weight:600;">Ур./день:</span>
-          <button class="day-pill lpd-pill active" data-lpd="1">1</button>
-          <button class="day-pill lpd-pill" data-lpd="2">2</button>
+          <button class="day-pill lpd-pill" data-lpd="1">1</button>
+          <button class="day-pill lpd-pill active" data-lpd="2">2</button>
         </div>
       </div>
 
@@ -1471,14 +1471,14 @@
     <div class="quarter-bar" id="quarterBar">
       <div style="display:flex; align-items:center; gap:6px; flex-wrap:wrap;">
         <div class="quarter-pills" id="quarterPills">
-          <button class="q-pill" data-period="q1" title="1 четверть: 01.09.2026 – 25.10.2026"><span class="q-current-dot" style="display:none;"></span>1 четв. <span class="q-pill-cnt" data-qcnt="q1">9</span></button>
-          <button class="q-pill active" data-period="q2" title="2 четверть: 05.11.2026 – 30.12.2026 (Текущая четверть)"><span class="q-current-dot" style="display: inline-block;"></span>2 четв. <span class="q-pill-cnt" data-qcnt="q2">8</span></button>
-          <button class="q-pill" data-period="q3" title="3 четверть: 11.01.2027 – 28.03.2027"><span class="q-current-dot" style="display:none;"></span>3 четв. <span class="q-pill-cnt" data-qcnt="q3">10</span></button>
-          <button class="q-pill" data-period="q4" title="4 четверть: 05.04.2027 – 31.05.2027"><span class="q-current-dot" style="display:none;"></span>4 четв. <span class="q-pill-cnt" data-qcnt="q4">6</span></button>
+          <button class="q-pill" data-period="q1" title="1 четверть: 01.09.2026 – 25.10.2026"><span class="q-current-dot" style="display:none;"></span>1 четв. <span class="q-pill-cnt" data-qcnt="q1">14</span></button>
+          <button class="q-pill active" data-period="q2" title="2 четверть: 05.11.2026 – 30.12.2026 (Текущая четверть)"><span class="q-current-dot" style="display: inline-block;"></span>2 четв. <span class="q-pill-cnt" data-qcnt="q2">16</span></button>
+          <button class="q-pill" data-period="q3" title="3 четверть: 11.01.2027 – 28.03.2027"><span class="q-current-dot" style="display:none;"></span>3 четв. <span class="q-pill-cnt" data-qcnt="q3">20</span></button>
+          <button class="q-pill" data-period="q4" title="4 четверть: 05.04.2027 – 31.05.2027"><span class="q-current-dot" style="display:none;"></span>4 четв. <span class="q-pill-cnt" data-qcnt="q4">12</span></button>
           <span class="q-sep"></span>
-          <button class="q-pill" data-period="h1" title="1 полугодие: 01.09.2026 – 30.12.2026">1 полуг. <span class="q-pill-cnt" data-qcnt="h1">17</span></button>
-          <button class="q-pill" data-period="h2" title="2 полугодие: 11.01.2027 – 31.05.2027">2 полуг. <span class="q-pill-cnt" data-qcnt="h2">16</span></button>
-          <button class="q-pill" data-period="all" title="Весь год: 01.09.2026 – 31.05.2027">Весь год <span class="q-pill-cnt" data-qcnt="all">33</span></button>
+          <button class="q-pill" data-period="h1" title="1 полугодие: 01.09.2026 – 30.12.2026">1 полуг. <span class="q-pill-cnt" data-qcnt="h1">30</span></button>
+          <button class="q-pill" data-period="h2" title="2 полугодие: 11.01.2027 – 31.05.2027">2 полуг. <span class="q-pill-cnt" data-qcnt="h2">32</span></button>
+          <button class="q-pill" data-period="all" title="Весь год: 01.09.2026 – 31.05.2027">Весь год <span class="q-pill-cnt" data-qcnt="all">62</span></button>
         </div>
         <button class="btn btn-sm" id="btnJumpCurrentQuarter" style="display:none;" title="Вернуться к текущей четверти">
           Текущая четверть
@@ -1490,7 +1490,7 @@
 
       <div class="quarter-meta" id="quarterMetaInfo">
     <span class="period-info-badge">2 четверть: 05.11 – 30.12</span>
-    <span>Показано уроков: <b>4</b> из 33</span>
+    <span>Показано уроков: <b>16</b> из 62</span>
   </div>
     </div>
 
@@ -1498,7 +1498,7 @@
     <div class="lesson-strip" id="lessonStrip">
       <div class="lesson-strip-info" id="lessonStripInfo">
     <span class="hw-pill">
-      <strong>Урок 10.11.2026 (Вт):</strong>
+      <strong>Урок 07.12.2026 (Пн • 1-й урок):</strong>
       <span><i style="color:var(--text-muted)">Тема не указана</i></span>
     </span>
     <span class="hw-pill">
@@ -1522,29 +1522,101 @@
       <table class="journal" id="journalTable">
         <thead id="journalHead"><tr>
     <th class="col-idx">№</th>
-    <th class="col-name">ФИО ученика</th><th class="date-th is-today" data-lkey="2026-11-10" title="Урок: 10.11.2026 (Вт)
+    <th class="col-name">ФИО ученика</th><th class="date-th" data-lkey="2026-11-09" title="Урок: 09.11.2026 (Пн)
 Нажмите, чтобы задать тему и ДЗ">
-      <div class="d-lnum">№10</div>
-      <div class="d-date">10.11</div>
-      <div><span class="d-dow">Вт</span></div>
+      <div class="d-lnum">№15</div>
+      <div class="d-date">09.11</div>
+      <div><span class="d-slot-badge">1 ур.</span></div>
       <div class="d-badges"></div>
-    </th><th class="date-th" data-lkey="2026-11-17" title="Урок: 17.11.2026 (Вт)
+    </th><th class="date-th pair-end" data-lkey="2026-11-09__2" title="Урок: 09.11.2026 (Пн) (2-й урок)
 Нажмите, чтобы задать тему и ДЗ">
-      <div class="d-lnum">№11</div>
-      <div class="d-date">17.11</div>
-      <div><span class="d-dow">Вт</span></div>
+      <div class="d-lnum">№16</div>
+      <div class="d-date">09.11</div>
+      <div><span class="d-slot-badge">2 ур.</span></div>
       <div class="d-badges"></div>
-    </th><th class="date-th" data-lkey="2026-11-24" title="Урок: 24.11.2026 (Вт)
+    </th><th class="date-th" data-lkey="2026-11-16" title="Урок: 16.11.2026 (Пн)
 Нажмите, чтобы задать тему и ДЗ">
-      <div class="d-lnum">№12</div>
-      <div class="d-date">24.11</div>
-      <div><span class="d-dow">Вт</span></div>
+      <div class="d-lnum">№17</div>
+      <div class="d-date">16.11</div>
+      <div><span class="d-slot-badge">1 ур.</span></div>
       <div class="d-badges"></div>
-    </th><th class="date-th" data-lkey="2026-12-01" title="Урок: 01.12.2026 (Вт)
+    </th><th class="date-th pair-end" data-lkey="2026-11-16__2" title="Урок: 16.11.2026 (Пн) (2-й урок)
 Нажмите, чтобы задать тему и ДЗ">
-      <div class="d-lnum">№13</div>
-      <div class="d-date">01.12</div>
-      <div><span class="d-dow">Вт</span></div>
+      <div class="d-lnum">№18</div>
+      <div class="d-date">16.11</div>
+      <div><span class="d-slot-badge">2 ур.</span></div>
+      <div class="d-badges"></div>
+    </th><th class="date-th" data-lkey="2026-11-23" title="Урок: 23.11.2026 (Пн)
+Нажмите, чтобы задать тему и ДЗ">
+      <div class="d-lnum">№19</div>
+      <div class="d-date">23.11</div>
+      <div><span class="d-slot-badge">1 ур.</span></div>
+      <div class="d-badges"></div>
+    </th><th class="date-th pair-end" data-lkey="2026-11-23__2" title="Урок: 23.11.2026 (Пн) (2-й урок)
+Нажмите, чтобы задать тему и ДЗ">
+      <div class="d-lnum">№20</div>
+      <div class="d-date">23.11</div>
+      <div><span class="d-slot-badge">2 ур.</span></div>
+      <div class="d-badges"></div>
+    </th><th class="date-th" data-lkey="2026-11-30" title="Урок: 30.11.2026 (Пн)
+Нажмите, чтобы задать тему и ДЗ">
+      <div class="d-lnum">№21</div>
+      <div class="d-date">30.11</div>
+      <div><span class="d-slot-badge">1 ур.</span></div>
+      <div class="d-badges"></div>
+    </th><th class="date-th pair-end" data-lkey="2026-11-30__2" title="Урок: 30.11.2026 (Пн) (2-й урок)
+Нажмите, чтобы задать тему и ДЗ">
+      <div class="d-lnum">№22</div>
+      <div class="d-date">30.11</div>
+      <div><span class="d-slot-badge">2 ур.</span></div>
+      <div class="d-badges"></div>
+    </th><th class="date-th is-today" data-lkey="2026-12-07" title="Урок: 07.12.2026 (Пн)
+Нажмите, чтобы задать тему и ДЗ">
+      <div class="d-lnum">№23</div>
+      <div class="d-date">07.12</div>
+      <div><span class="d-slot-badge">1 ур.</span></div>
+      <div class="d-badges"></div>
+    </th><th class="date-th pair-end" data-lkey="2026-12-07__2" title="Урок: 07.12.2026 (Пн) (2-й урок)
+Нажмите, чтобы задать тему и ДЗ">
+      <div class="d-lnum">№24</div>
+      <div class="d-date">07.12</div>
+      <div><span class="d-slot-badge">2 ур.</span></div>
+      <div class="d-badges"></div>
+    </th><th class="date-th" data-lkey="2026-12-14" title="Урок: 14.12.2026 (Пн)
+Нажмите, чтобы задать тему и ДЗ">
+      <div class="d-lnum">№25</div>
+      <div class="d-date">14.12</div>
+      <div><span class="d-slot-badge">1 ур.</span></div>
+      <div class="d-badges"></div>
+    </th><th class="date-th pair-end" data-lkey="2026-12-14__2" title="Урок: 14.12.2026 (Пн) (2-й урок)
+Нажмите, чтобы задать тему и ДЗ">
+      <div class="d-lnum">№26</div>
+      <div class="d-date">14.12</div>
+      <div><span class="d-slot-badge">2 ур.</span></div>
+      <div class="d-badges"></div>
+    </th><th class="date-th" data-lkey="2026-12-21" title="Урок: 21.12.2026 (Пн)
+Нажмите, чтобы задать тему и ДЗ">
+      <div class="d-lnum">№27</div>
+      <div class="d-date">21.12</div>
+      <div><span class="d-slot-badge">1 ур.</span></div>
+      <div class="d-badges"></div>
+    </th><th class="date-th pair-end" data-lkey="2026-12-21__2" title="Урок: 21.12.2026 (Пн) (2-й урок)
+Нажмите, чтобы задать тему и ДЗ">
+      <div class="d-lnum">№28</div>
+      <div class="d-date">21.12</div>
+      <div><span class="d-slot-badge">2 ур.</span></div>
+      <div class="d-badges"></div>
+    </th><th class="date-th" data-lkey="2026-12-28" title="Урок: 28.12.2026 (Пн)
+Нажмите, чтобы задать тему и ДЗ">
+      <div class="d-lnum">№29</div>
+      <div class="d-date">28.12</div>
+      <div><span class="d-slot-badge">1 ур.</span></div>
+      <div class="d-badges"></div>
+    </th><th class="date-th pair-end" data-lkey="2026-12-28__2" title="Урок: 28.12.2026 (Пн) (2-й урок)
+Нажмите, чтобы задать тему и ДЗ">
+      <div class="d-lnum">№30</div>
+      <div class="d-date">28.12</div>
+      <div><span class="d-slot-badge">2 ур.</span></div>
       <div class="d-badges"></div>
     </th>
     <th class="col-avg" title="Средний балл (2 четверть)">Ср.</th>
@@ -1555,26 +1627,74 @@
         <tbody id="journalBody"><tr>
       <td class="col-idx">1</td>
       <td class="col-name">
-        <div class="student-cell" data-stid="inf_6_s1" title="Белан Данислав Ильич">
-          <span class="student-name-txt">Белан Данислав Ильич</span>
+        <div class="student-cell" data-stid="trud_5_s1" title="Алексейчук Михаил Александрович">
+          <span class="student-name-txt">Алексейчук Михаил Александрович</span>
           <span class="student-icons">
             
             
           </span>
         </div>
-      </td><td class="grade-cell" data-stid="inf_6_s1" data-lkey="2026-11-10" title="Белан Данислав Ильич • 10.11.2026 (Вт)
+      </td><td class="grade-cell" data-stid="trud_5_s1" data-lkey="2026-11-09" title="Алексейчук Михаил Александрович • 09.11.2026 (Пн)
+Нажмите для выставления оценки">
+        
+        
+      </td><td class="grade-cell pair-end" data-stid="trud_5_s1" data-lkey="2026-11-09__2" title="Алексейчук Михаил Александрович • 09.11.2026 (Пн) (2-й урок)
+Нажмите для выставления оценки">
+        
+        
+      </td><td class="grade-cell" data-stid="trud_5_s1" data-lkey="2026-11-16" title="Алексейчук Михаил Александрович • 16.11.2026 (Пн)
 Отметка: 5">
         <span class="g-chip g-5">5</span>
         
-      </td><td class="grade-cell" data-stid="inf_6_s1" data-lkey="2026-11-17" title="Белан Данислав Ильич • 17.11.2026 (Вт)
+      </td><td class="grade-cell pair-end" data-stid="trud_5_s1" data-lkey="2026-11-16__2" title="Алексейчук Михаил Александрович • 16.11.2026 (Пн) (2-й урок)
 Нажмите для выставления оценки">
         
         
-      </td><td class="grade-cell" data-stid="inf_6_s1" data-lkey="2026-11-24" title="Белан Данислав Ильич • 24.11.2026 (Вт)
+      </td><td class="grade-cell" data-stid="trud_5_s1" data-lkey="2026-11-23" title="Алексейчук Михаил Александрович • 23.11.2026 (Пн)
+Отметка: 5">
+        <span class="g-chip g-5">5</span>
+        
+      </td><td class="grade-cell pair-end" data-stid="trud_5_s1" data-lkey="2026-11-23__2" title="Алексейчук Михаил Александрович • 23.11.2026 (Пн) (2-й урок)
 Нажмите для выставления оценки">
         
         
-      </td><td class="grade-cell" data-stid="inf_6_s1" data-lkey="2026-12-01" title="Белан Данислав Ильич • 01.12.2026 (Вт)
+      </td><td class="grade-cell" data-stid="trud_5_s1" data-lkey="2026-11-30" title="Алексейчук Михаил Александрович • 30.11.2026 (Пн)
+Отметка: 5">
+        <span class="g-chip g-5">5</span>
+        
+      </td><td class="grade-cell pair-end" data-stid="trud_5_s1" data-lkey="2026-11-30__2" title="Алексейчук Михаил Александрович • 30.11.2026 (Пн) (2-й урок)
+Нажмите для выставления оценки">
+        
+        
+      </td><td class="grade-cell" data-stid="trud_5_s1" data-lkey="2026-12-07" title="Алексейчук Михаил Александрович • 07.12.2026 (Пн)
+Нажмите для выставления оценки">
+        
+        
+      </td><td class="grade-cell pair-end" data-stid="trud_5_s1" data-lkey="2026-12-07__2" title="Алексейчук Михаил Александрович • 07.12.2026 (Пн) (2-й урок)
+Нажмите для выставления оценки">
+        
+        
+      </td><td class="grade-cell" data-stid="trud_5_s1" data-lkey="2026-12-14" title="Алексейчук Михаил Александрович • 14.12.2026 (Пн)
+Нажмите для выставления оценки">
+        
+        
+      </td><td class="grade-cell pair-end" data-stid="trud_5_s1" data-lkey="2026-12-14__2" title="Алексейчук Михаил Александрович • 14.12.2026 (Пн) (2-й урок)
+Нажмите для выставления оценки">
+        
+        
+      </td><td class="grade-cell" data-stid="trud_5_s1" data-lkey="2026-12-21" title="Алексейчук Михаил Александрович • 21.12.2026 (Пн)
+Нажмите для выставления оценки">
+        
+        
+      </td><td class="grade-cell pair-end" data-stid="trud_5_s1" data-lkey="2026-12-21__2" title="Алексейчук Михаил Александрович • 21.12.2026 (Пн) (2-й урок)
+Нажмите для выставления оценки">
+        
+        
+      </td><td class="grade-cell" data-stid="trud_5_s1" data-lkey="2026-12-28" title="Алексейчук Михаил Александрович • 28.12.2026 (Пн)
+Нажмите для выставления оценки">
+        
+        
+      </td><td class="grade-cell pair-end" data-stid="trud_5_s1" data-lkey="2026-12-28__2" title="Алексейчук Михаил Александрович • 28.12.2026 (Пн) (2-й урок)
 Нажмите для выставления оценки">
         
         
@@ -1582,7 +1702,7 @@
       <td class="col-avg"><span class="avg-val avg-5">5.00</span></td>
       <td class="col-rec">5</td>
       <td class="col-fin">
-        <select class="final-select" data-finkey="q2_inf_6_s1">
+        <select class="final-select" data-finkey="q2_trud_5_s1">
           <option value="" selected="">—</option>
           <option value="5">5</option>
           <option value="4">4</option>
@@ -1596,34 +1716,82 @@
     </tr><tr>
       <td class="col-idx">2</td>
       <td class="col-name">
-        <div class="student-cell" data-stid="inf_6_s2" title="Бесчастная Диана Александровна">
-          <span class="student-name-txt">Бесчастная Диана Александровна</span>
+        <div class="student-cell" data-stid="trud_5_s2" title="Гончаров Иван Артёмович">
+          <span class="student-name-txt">Гончаров Иван Артёмович</span>
           <span class="student-icons">
             
             
           </span>
         </div>
-      </td><td class="grade-cell" data-stid="inf_6_s2" data-lkey="2026-11-10" title="Бесчастная Диана Александровна • 10.11.2026 (Вт)
+      </td><td class="grade-cell" data-stid="trud_5_s2" data-lkey="2026-11-09" title="Гончаров Иван Артёмович • 09.11.2026 (Пн)
 Нажмите для выставления оценки">
         
         
-      </td><td class="grade-cell" data-stid="inf_6_s2" data-lkey="2026-11-17" title="Бесчастная Диана Александровна • 17.11.2026 (Вт)
+      </td><td class="grade-cell pair-end" data-stid="trud_5_s2" data-lkey="2026-11-09__2" title="Гончаров Иван Артёмович • 09.11.2026 (Пн) (2-й урок)
 Нажмите для выставления оценки">
         
         
-      </td><td class="grade-cell" data-stid="inf_6_s2" data-lkey="2026-11-24" title="Бесчастная Диана Александровна • 24.11.2026 (Вт)
+      </td><td class="grade-cell" data-stid="trud_5_s2" data-lkey="2026-11-16" title="Гончаров Иван Артёмович • 16.11.2026 (Пн)
+Отметка: 5">
+        <span class="g-chip g-5">5</span>
+        
+      </td><td class="grade-cell pair-end" data-stid="trud_5_s2" data-lkey="2026-11-16__2" title="Гончаров Иван Артёмович • 16.11.2026 (Пн) (2-й урок)
 Нажмите для выставления оценки">
         
         
-      </td><td class="grade-cell" data-stid="inf_6_s2" data-lkey="2026-12-01" title="Бесчастная Диана Александровна • 01.12.2026 (Вт)
+      </td><td class="grade-cell" data-stid="trud_5_s2" data-lkey="2026-11-23" title="Гончаров Иван Артёмович • 23.11.2026 (Пн)
+Отметка: 5">
+        <span class="g-chip g-5">5</span>
+        
+      </td><td class="grade-cell pair-end" data-stid="trud_5_s2" data-lkey="2026-11-23__2" title="Гончаров Иван Артёмович • 23.11.2026 (Пн) (2-й урок)
+Нажмите для выставления оценки">
+        
+        
+      </td><td class="grade-cell" data-stid="trud_5_s2" data-lkey="2026-11-30" title="Гончаров Иван Артёмович • 30.11.2026 (Пн)
+Отметка: 4">
+        <span class="g-chip g-4">4</span>
+        
+      </td><td class="grade-cell pair-end" data-stid="trud_5_s2" data-lkey="2026-11-30__2" title="Гончаров Иван Артёмович • 30.11.2026 (Пн) (2-й урок)
+Нажмите для выставления оценки">
+        
+        
+      </td><td class="grade-cell" data-stid="trud_5_s2" data-lkey="2026-12-07" title="Гончаров Иван Артёмович • 07.12.2026 (Пн)
+Нажмите для выставления оценки">
+        
+        
+      </td><td class="grade-cell pair-end" data-stid="trud_5_s2" data-lkey="2026-12-07__2" title="Гончаров Иван Артёмович • 07.12.2026 (Пн) (2-й урок)
+Нажмите для выставления оценки">
+        
+        
+      </td><td class="grade-cell" data-stid="trud_5_s2" data-lkey="2026-12-14" title="Гончаров Иван Артёмович • 14.12.2026 (Пн)
+Нажмите для выставления оценки">
+        
+        
+      </td><td class="grade-cell pair-end" data-stid="trud_5_s2" data-lkey="2026-12-14__2" title="Гончаров Иван Артёмович • 14.12.2026 (Пн) (2-й урок)
+Нажмите для выставления оценки">
+        
+        
+      </td><td class="grade-cell" data-stid="trud_5_s2" data-lkey="2026-12-21" title="Гончаров Иван Артёмович • 21.12.2026 (Пн)
+Нажмите для выставления оценки">
+        
+        
+      </td><td class="grade-cell pair-end" data-stid="trud_5_s2" data-lkey="2026-12-21__2" title="Гончаров Иван Артёмович • 21.12.2026 (Пн) (2-й урок)
+Нажмите для выставления оценки">
+        
+        
+      </td><td class="grade-cell" data-stid="trud_5_s2" data-lkey="2026-12-28" title="Гончаров Иван Артёмович • 28.12.2026 (Пн)
+Нажмите для выставления оценки">
+        
+        
+      </td><td class="grade-cell pair-end" data-stid="trud_5_s2" data-lkey="2026-12-28__2" title="Гончаров Иван Артёмович • 28.12.2026 (Пн) (2-й урок)
 Нажмите для выставления оценки">
         
         
       </td>
-      <td class="col-avg"><span class="avg-val ">—</span></td>
-      <td class="col-rec">—</td>
+      <td class="col-avg"><span class="avg-val avg-5">4.67</span></td>
+      <td class="col-rec">5</td>
       <td class="col-fin">
-        <select class="final-select" data-finkey="q2_inf_6_s2">
+        <select class="final-select" data-finkey="q2_trud_5_s2">
           <option value="" selected="">—</option>
           <option value="5">5</option>
           <option value="4">4</option>
@@ -1637,26 +1805,74 @@
     </tr><tr>
       <td class="col-idx">3</td>
       <td class="col-name">
-        <div class="student-cell" data-stid="inf_6_s3" title="Богославский Павел Сергеевич">
-          <span class="student-name-txt">Богославский Павел Сергеевич</span>
+        <div class="student-cell" data-stid="trud_5_s3" title="Калинин Алексей Дмитриевич">
+          <span class="student-name-txt">Калинин Алексей Дмитриевич</span>
           <span class="student-icons">
             
             
           </span>
         </div>
-      </td><td class="grade-cell" data-stid="inf_6_s3" data-lkey="2026-11-10" title="Богославский Павел Сергеевич • 10.11.2026 (Вт)
+      </td><td class="grade-cell" data-stid="trud_5_s3" data-lkey="2026-11-09" title="Калинин Алексей Дмитриевич • 09.11.2026 (Пн)
 Нажмите для выставления оценки">
         
         
-      </td><td class="grade-cell" data-stid="inf_6_s3" data-lkey="2026-11-17" title="Богославский Павел Сергеевич • 17.11.2026 (Вт)
+      </td><td class="grade-cell pair-end" data-stid="trud_5_s3" data-lkey="2026-11-09__2" title="Калинин Алексей Дмитриевич • 09.11.2026 (Пн) (2-й урок)
 Нажмите для выставления оценки">
         
         
-      </td><td class="grade-cell" data-stid="inf_6_s3" data-lkey="2026-11-24" title="Богославский Павел Сергеевич • 24.11.2026 (Вт)
+      </td><td class="grade-cell" data-stid="trud_5_s3" data-lkey="2026-11-16" title="Калинин Алексей Дмитриевич • 16.11.2026 (Пн)
 Нажмите для выставления оценки">
         
         
-      </td><td class="grade-cell" data-stid="inf_6_s3" data-lkey="2026-12-01" title="Богославский Павел Сергеевич • 01.12.2026 (Вт)
+      </td><td class="grade-cell pair-end" data-stid="trud_5_s3" data-lkey="2026-11-16__2" title="Калинин Алексей Дмитриевич • 16.11.2026 (Пн) (2-й урок)
+Нажмите для выставления оценки">
+        
+        
+      </td><td class="grade-cell" data-stid="trud_5_s3" data-lkey="2026-11-23" title="Калинин Алексей Дмитриевич • 23.11.2026 (Пн)
+Нажмите для выставления оценки">
+        
+        
+      </td><td class="grade-cell pair-end" data-stid="trud_5_s3" data-lkey="2026-11-23__2" title="Калинин Алексей Дмитриевич • 23.11.2026 (Пн) (2-й урок)
+Нажмите для выставления оценки">
+        
+        
+      </td><td class="grade-cell" data-stid="trud_5_s3" data-lkey="2026-11-30" title="Калинин Алексей Дмитриевич • 30.11.2026 (Пн)
+Нажмите для выставления оценки">
+        
+        
+      </td><td class="grade-cell pair-end" data-stid="trud_5_s3" data-lkey="2026-11-30__2" title="Калинин Алексей Дмитриевич • 30.11.2026 (Пн) (2-й урок)
+Нажмите для выставления оценки">
+        
+        
+      </td><td class="grade-cell" data-stid="trud_5_s3" data-lkey="2026-12-07" title="Калинин Алексей Дмитриевич • 07.12.2026 (Пн)
+Нажмите для выставления оценки">
+        
+        
+      </td><td class="grade-cell pair-end" data-stid="trud_5_s3" data-lkey="2026-12-07__2" title="Калинин Алексей Дмитриевич • 07.12.2026 (Пн) (2-й урок)
+Нажмите для выставления оценки">
+        
+        
+      </td><td class="grade-cell" data-stid="trud_5_s3" data-lkey="2026-12-14" title="Калинин Алексей Дмитриевич • 14.12.2026 (Пн)
+Нажмите для выставления оценки">
+        
+        
+      </td><td class="grade-cell pair-end" data-stid="trud_5_s3" data-lkey="2026-12-14__2" title="Калинин Алексей Дмитриевич • 14.12.2026 (Пн) (2-й урок)
+Нажмите для выставления оценки">
+        
+        
+      </td><td class="grade-cell" data-stid="trud_5_s3" data-lkey="2026-12-21" title="Калинин Алексей Дмитриевич • 21.12.2026 (Пн)
+Нажмите для выставления оценки">
+        
+        
+      </td><td class="grade-cell pair-end" data-stid="trud_5_s3" data-lkey="2026-12-21__2" title="Калинин Алексей Дмитриевич • 21.12.2026 (Пн) (2-й урок)
+Нажмите для выставления оценки">
+        
+        
+      </td><td class="grade-cell" data-stid="trud_5_s3" data-lkey="2026-12-28" title="Калинин Алексей Дмитриевич • 28.12.2026 (Пн)
+Нажмите для выставления оценки">
+        
+        
+      </td><td class="grade-cell pair-end" data-stid="trud_5_s3" data-lkey="2026-12-28__2" title="Калинин Алексей Дмитриевич • 28.12.2026 (Пн) (2-й урок)
 Нажмите для выставления оценки">
         
         
@@ -1664,7 +1880,7 @@
       <td class="col-avg"><span class="avg-val ">—</span></td>
       <td class="col-rec">—</td>
       <td class="col-fin">
-        <select class="final-select" data-finkey="q2_inf_6_s3">
+        <select class="final-select" data-finkey="q2_trud_5_s3">
           <option value="" selected="">—</option>
           <option value="5">5</option>
           <option value="4">4</option>
@@ -1678,26 +1894,74 @@
     </tr><tr>
       <td class="col-idx">4</td>
       <td class="col-name">
-        <div class="student-cell" data-stid="inf_6_s4" title="Бородин Илья Витальевич">
-          <span class="student-name-txt">Бородин Илья Витальевич</span>
+        <div class="student-cell" data-stid="trud_5_s4" title="Кучма Алина Викторовна">
+          <span class="student-name-txt">Кучма Алина Викторовна</span>
           <span class="student-icons">
             
             
           </span>
         </div>
-      </td><td class="grade-cell" data-stid="inf_6_s4" data-lkey="2026-11-10" title="Бородин Илья Витальевич • 10.11.2026 (Вт)
+      </td><td class="grade-cell" data-stid="trud_5_s4" data-lkey="2026-11-09" title="Кучма Алина Викторовна • 09.11.2026 (Пн)
 Нажмите для выставления оценки">
         
         
-      </td><td class="grade-cell" data-stid="inf_6_s4" data-lkey="2026-11-17" title="Бородин Илья Витальевич • 17.11.2026 (Вт)
+      </td><td class="grade-cell pair-end" data-stid="trud_5_s4" data-lkey="2026-11-09__2" title="Кучма Алина Викторовна • 09.11.2026 (Пн) (2-й урок)
 Нажмите для выставления оценки">
         
         
-      </td><td class="grade-cell" data-stid="inf_6_s4" data-lkey="2026-11-24" title="Бородин Илья Витальевич • 24.11.2026 (Вт)
+      </td><td class="grade-cell" data-stid="trud_5_s4" data-lkey="2026-11-16" title="Кучма Алина Викторовна • 16.11.2026 (Пн)
 Нажмите для выставления оценки">
         
         
-      </td><td class="grade-cell" data-stid="inf_6_s4" data-lkey="2026-12-01" title="Бородин Илья Витальевич • 01.12.2026 (Вт)
+      </td><td class="grade-cell pair-end" data-stid="trud_5_s4" data-lkey="2026-11-16__2" title="Кучма Алина Викторовна • 16.11.2026 (Пн) (2-й урок)
+Нажмите для выставления оценки">
+        
+        
+      </td><td class="grade-cell" data-stid="trud_5_s4" data-lkey="2026-11-23" title="Кучма Алина Викторовна • 23.11.2026 (Пн)
+Нажмите для выставления оценки">
+        
+        
+      </td><td class="grade-cell pair-end" data-stid="trud_5_s4" data-lkey="2026-11-23__2" title="Кучма Алина Викторовна • 23.11.2026 (Пн) (2-й урок)
+Нажмите для выставления оценки">
+        
+        
+      </td><td class="grade-cell" data-stid="trud_5_s4" data-lkey="2026-11-30" title="Кучма Алина Викторовна • 30.11.2026 (Пн)
+Нажмите для выставления оценки">
+        
+        
+      </td><td class="grade-cell pair-end" data-stid="trud_5_s4" data-lkey="2026-11-30__2" title="Кучма Алина Викторовна • 30.11.2026 (Пн) (2-й урок)
+Нажмите для выставления оценки">
+        
+        
+      </td><td class="grade-cell" data-stid="trud_5_s4" data-lkey="2026-12-07" title="Кучма Алина Викторовна • 07.12.2026 (Пн)
+Нажмите для выставления оценки">
+        
+        
+      </td><td class="grade-cell pair-end" data-stid="trud_5_s4" data-lkey="2026-12-07__2" title="Кучма Алина Викторовна • 07.12.2026 (Пн) (2-й урок)
+Нажмите для выставления оценки">
+        
+        
+      </td><td class="grade-cell" data-stid="trud_5_s4" data-lkey="2026-12-14" title="Кучма Алина Викторовна • 14.12.2026 (Пн)
+Нажмите для выставления оценки">
+        
+        
+      </td><td class="grade-cell pair-end" data-stid="trud_5_s4" data-lkey="2026-12-14__2" title="Кучма Алина Викторовна • 14.12.2026 (Пн) (2-й урок)
+Нажмите для выставления оценки">
+        
+        
+      </td><td class="grade-cell" data-stid="trud_5_s4" data-lkey="2026-12-21" title="Кучма Алина Викторовна • 21.12.2026 (Пн)
+Нажмите для выставления оценки">
+        
+        
+      </td><td class="grade-cell pair-end" data-stid="trud_5_s4" data-lkey="2026-12-21__2" title="Кучма Алина Викторовна • 21.12.2026 (Пн) (2-й урок)
+Нажмите для выставления оценки">
+        
+        
+      </td><td class="grade-cell" data-stid="trud_5_s4" data-lkey="2026-12-28" title="Кучма Алина Викторовна • 28.12.2026 (Пн)
+Нажмите для выставления оценки">
+        
+        
+      </td><td class="grade-cell pair-end" data-stid="trud_5_s4" data-lkey="2026-12-28__2" title="Кучма Алина Викторовна • 28.12.2026 (Пн) (2-й урок)
 Нажмите для выставления оценки">
         
         
@@ -1705,7 +1969,7 @@
       <td class="col-avg"><span class="avg-val ">—</span></td>
       <td class="col-rec">—</td>
       <td class="col-fin">
-        <select class="final-select" data-finkey="q2_inf_6_s4">
+        <select class="final-select" data-finkey="q2_trud_5_s4">
           <option value="" selected="">—</option>
           <option value="5">5</option>
           <option value="4">4</option>
@@ -1719,26 +1983,74 @@
     </tr><tr>
       <td class="col-idx">5</td>
       <td class="col-name">
-        <div class="student-cell" data-stid="inf_6_s5" title="Гаврилова Валерия Александровна">
-          <span class="student-name-txt">Гаврилова Валерия Александровна</span>
+        <div class="student-cell" data-stid="trud_5_s5" title="Лакомый Илья Витальевич">
+          <span class="student-name-txt">Лакомый Илья Витальевич</span>
           <span class="student-icons">
             
             
           </span>
         </div>
-      </td><td class="grade-cell" data-stid="inf_6_s5" data-lkey="2026-11-10" title="Гаврилова Валерия Александровна • 10.11.2026 (Вт)
+      </td><td class="grade-cell" data-stid="trud_5_s5" data-lkey="2026-11-09" title="Лакомый Илья Витальевич • 09.11.2026 (Пн)
 Нажмите для выставления оценки">
         
         
-      </td><td class="grade-cell" data-stid="inf_6_s5" data-lkey="2026-11-17" title="Гаврилова Валерия Александровна • 17.11.2026 (Вт)
+      </td><td class="grade-cell pair-end" data-stid="trud_5_s5" data-lkey="2026-11-09__2" title="Лакомый Илья Витальевич • 09.11.2026 (Пн) (2-й урок)
 Нажмите для выставления оценки">
         
         
-      </td><td class="grade-cell" data-stid="inf_6_s5" data-lkey="2026-11-24" title="Гаврилова Валерия Александровна • 24.11.2026 (Вт)
+      </td><td class="grade-cell" data-stid="trud_5_s5" data-lkey="2026-11-16" title="Лакомый Илья Витальевич • 16.11.2026 (Пн)
 Нажмите для выставления оценки">
         
         
-      </td><td class="grade-cell" data-stid="inf_6_s5" data-lkey="2026-12-01" title="Гаврилова Валерия Александровна • 01.12.2026 (Вт)
+      </td><td class="grade-cell pair-end" data-stid="trud_5_s5" data-lkey="2026-11-16__2" title="Лакомый Илья Витальевич • 16.11.2026 (Пн) (2-й урок)
+Нажмите для выставления оценки">
+        
+        
+      </td><td class="grade-cell" data-stid="trud_5_s5" data-lkey="2026-11-23" title="Лакомый Илья Витальевич • 23.11.2026 (Пн)
+Нажмите для выставления оценки">
+        
+        
+      </td><td class="grade-cell pair-end" data-stid="trud_5_s5" data-lkey="2026-11-23__2" title="Лакомый Илья Витальевич • 23.11.2026 (Пн) (2-й урок)
+Нажмите для выставления оценки">
+        
+        
+      </td><td class="grade-cell" data-stid="trud_5_s5" data-lkey="2026-11-30" title="Лакомый Илья Витальевич • 30.11.2026 (Пн)
+Нажмите для выставления оценки">
+        
+        
+      </td><td class="grade-cell pair-end" data-stid="trud_5_s5" data-lkey="2026-11-30__2" title="Лакомый Илья Витальевич • 30.11.2026 (Пн) (2-й урок)
+Нажмите для выставления оценки">
+        
+        
+      </td><td class="grade-cell" data-stid="trud_5_s5" data-lkey="2026-12-07" title="Лакомый Илья Витальевич • 07.12.2026 (Пн)
+Нажмите для выставления оценки">
+        
+        
+      </td><td class="grade-cell pair-end" data-stid="trud_5_s5" data-lkey="2026-12-07__2" title="Лакомый Илья Витальевич • 07.12.2026 (Пн) (2-й урок)
+Нажмите для выставления оценки">
+        
+        
+      </td><td class="grade-cell" data-stid="trud_5_s5" data-lkey="2026-12-14" title="Лакомый Илья Витальевич • 14.12.2026 (Пн)
+Нажмите для выставления оценки">
+        
+        
+      </td><td class="grade-cell pair-end" data-stid="trud_5_s5" data-lkey="2026-12-14__2" title="Лакомый Илья Витальевич • 14.12.2026 (Пн) (2-й урок)
+Нажмите для выставления оценки">
+        
+        
+      </td><td class="grade-cell" data-stid="trud_5_s5" data-lkey="2026-12-21" title="Лакомый Илья Витальевич • 21.12.2026 (Пн)
+Нажмите для выставления оценки">
+        
+        
+      </td><td class="grade-cell pair-end" data-stid="trud_5_s5" data-lkey="2026-12-21__2" title="Лакомый Илья Витальевич • 21.12.2026 (Пн) (2-й урок)
+Нажмите для выставления оценки">
+        
+        
+      </td><td class="grade-cell" data-stid="trud_5_s5" data-lkey="2026-12-28" title="Лакомый Илья Витальевич • 28.12.2026 (Пн)
+Нажмите для выставления оценки">
+        
+        
+      </td><td class="grade-cell pair-end" data-stid="trud_5_s5" data-lkey="2026-12-28__2" title="Лакомый Илья Витальевич • 28.12.2026 (Пн) (2-й урок)
 Нажмите для выставления оценки">
         
         
@@ -1746,7 +2058,7 @@
       <td class="col-avg"><span class="avg-val ">—</span></td>
       <td class="col-rec">—</td>
       <td class="col-fin">
-        <select class="final-select" data-finkey="q2_inf_6_s5">
+        <select class="final-select" data-finkey="q2_trud_5_s5">
           <option value="" selected="">—</option>
           <option value="5">5</option>
           <option value="4">4</option>
@@ -1760,34 +2072,82 @@
     </tr><tr>
       <td class="col-idx">6</td>
       <td class="col-name">
-        <div class="student-cell" data-stid="inf_6_s6" title="Демочка Виктория Витальевна">
-          <span class="student-name-txt">Демочка Виктория Витальевна</span>
+        <div class="student-cell" data-stid="trud_5_s6" title="Малеев Михаил Денисович">
+          <span class="student-name-txt">Малеев Михаил Денисович</span>
           <span class="student-icons">
             
             
           </span>
         </div>
-      </td><td class="grade-cell" data-stid="inf_6_s6" data-lkey="2026-11-10" title="Демочка Виктория Витальевна • 10.11.2026 (Вт)
+      </td><td class="grade-cell" data-stid="trud_5_s6" data-lkey="2026-11-09" title="Малеев Михаил Денисович • 09.11.2026 (Пн)
 Нажмите для выставления оценки">
         
         
-      </td><td class="grade-cell" data-stid="inf_6_s6" data-lkey="2026-11-17" title="Демочка Виктория Витальевна • 17.11.2026 (Вт)
+      </td><td class="grade-cell pair-end" data-stid="trud_5_s6" data-lkey="2026-11-09__2" title="Малеев Михаил Денисович • 09.11.2026 (Пн) (2-й урок)
 Нажмите для выставления оценки">
         
         
-      </td><td class="grade-cell" data-stid="inf_6_s6" data-lkey="2026-11-24" title="Демочка Виктория Витальевна • 24.11.2026 (Вт)
+      </td><td class="grade-cell" data-stid="trud_5_s6" data-lkey="2026-11-16" title="Малеев Михаил Денисович • 16.11.2026 (Пн)
+Отметка: 5">
+        <span class="g-chip g-5">5</span>
+        
+      </td><td class="grade-cell pair-end" data-stid="trud_5_s6" data-lkey="2026-11-16__2" title="Малеев Михаил Денисович • 16.11.2026 (Пн) (2-й урок)
 Нажмите для выставления оценки">
         
         
-      </td><td class="grade-cell" data-stid="inf_6_s6" data-lkey="2026-12-01" title="Демочка Виктория Витальевна • 01.12.2026 (Вт)
+      </td><td class="grade-cell" data-stid="trud_5_s6" data-lkey="2026-11-23" title="Малеев Михаил Денисович • 23.11.2026 (Пн)
+Отметка: 5">
+        <span class="g-chip g-5">5</span>
+        
+      </td><td class="grade-cell pair-end" data-stid="trud_5_s6" data-lkey="2026-11-23__2" title="Малеев Михаил Денисович • 23.11.2026 (Пн) (2-й урок)
+Нажмите для выставления оценки">
+        
+        
+      </td><td class="grade-cell" data-stid="trud_5_s6" data-lkey="2026-11-30" title="Малеев Михаил Денисович • 30.11.2026 (Пн)
+Отметка: 5">
+        <span class="g-chip g-5">5</span>
+        
+      </td><td class="grade-cell pair-end" data-stid="trud_5_s6" data-lkey="2026-11-30__2" title="Малеев Михаил Денисович • 30.11.2026 (Пн) (2-й урок)
+Нажмите для выставления оценки">
+        
+        
+      </td><td class="grade-cell" data-stid="trud_5_s6" data-lkey="2026-12-07" title="Малеев Михаил Денисович • 07.12.2026 (Пн)
+Нажмите для выставления оценки">
+        
+        
+      </td><td class="grade-cell pair-end" data-stid="trud_5_s6" data-lkey="2026-12-07__2" title="Малеев Михаил Денисович • 07.12.2026 (Пн) (2-й урок)
+Нажмите для выставления оценки">
+        
+        
+      </td><td class="grade-cell" data-stid="trud_5_s6" data-lkey="2026-12-14" title="Малеев Михаил Денисович • 14.12.2026 (Пн)
+Нажмите для выставления оценки">
+        
+        
+      </td><td class="grade-cell pair-end" data-stid="trud_5_s6" data-lkey="2026-12-14__2" title="Малеев Михаил Денисович • 14.12.2026 (Пн) (2-й урок)
+Нажмите для выставления оценки">
+        
+        
+      </td><td class="grade-cell" data-stid="trud_5_s6" data-lkey="2026-12-21" title="Малеев Михаил Денисович • 21.12.2026 (Пн)
+Нажмите для выставления оценки">
+        
+        
+      </td><td class="grade-cell pair-end" data-stid="trud_5_s6" data-lkey="2026-12-21__2" title="Малеев Михаил Денисович • 21.12.2026 (Пн) (2-й урок)
+Нажмите для выставления оценки">
+        
+        
+      </td><td class="grade-cell" data-stid="trud_5_s6" data-lkey="2026-12-28" title="Малеев Михаил Денисович • 28.12.2026 (Пн)
+Нажмите для выставления оценки">
+        
+        
+      </td><td class="grade-cell pair-end" data-stid="trud_5_s6" data-lkey="2026-12-28__2" title="Малеев Михаил Денисович • 28.12.2026 (Пн) (2-й урок)
 Нажмите для выставления оценки">
         
         
       </td>
-      <td class="col-avg"><span class="avg-val ">—</span></td>
-      <td class="col-rec">—</td>
+      <td class="col-avg"><span class="avg-val avg-5">5.00</span></td>
+      <td class="col-rec">5</td>
       <td class="col-fin">
-        <select class="final-select" data-finkey="q2_inf_6_s6">
+        <select class="final-select" data-finkey="q2_trud_5_s6">
           <option value="" selected="">—</option>
           <option value="5">5</option>
           <option value="4">4</option>
@@ -1801,26 +2161,74 @@
     </tr><tr>
       <td class="col-idx">7</td>
       <td class="col-name">
-        <div class="student-cell" data-stid="inf_6_s7" title="Емец Никита Сергеевич">
-          <span class="student-name-txt">Емец Никита Сергеевич</span>
+        <div class="student-cell" data-stid="trud_5_s7" title="Насатенко Сергей Викторович">
+          <span class="student-name-txt">Насатенко Сергей Викторович</span>
           <span class="student-icons">
             
             
           </span>
         </div>
-      </td><td class="grade-cell" data-stid="inf_6_s7" data-lkey="2026-11-10" title="Емец Никита Сергеевич • 10.11.2026 (Вт)
-Отметка: 5">
-        <span class="g-chip g-5">5</span>
-        
-      </td><td class="grade-cell" data-stid="inf_6_s7" data-lkey="2026-11-17" title="Емец Никита Сергеевич • 17.11.2026 (Вт)
-Отметка: 5">
-        <span class="g-chip g-5">5</span>
-        
-      </td><td class="grade-cell" data-stid="inf_6_s7" data-lkey="2026-11-24" title="Емец Никита Сергеевич • 24.11.2026 (Вт)
+      </td><td class="grade-cell" data-stid="trud_5_s7" data-lkey="2026-11-09" title="Насатенко Сергей Викторович • 09.11.2026 (Пн)
 Нажмите для выставления оценки">
         
         
-      </td><td class="grade-cell" data-stid="inf_6_s7" data-lkey="2026-12-01" title="Емец Никита Сергеевич • 01.12.2026 (Вт)
+      </td><td class="grade-cell pair-end" data-stid="trud_5_s7" data-lkey="2026-11-09__2" title="Насатенко Сергей Викторович • 09.11.2026 (Пн) (2-й урок)
+Нажмите для выставления оценки">
+        
+        
+      </td><td class="grade-cell" data-stid="trud_5_s7" data-lkey="2026-11-16" title="Насатенко Сергей Викторович • 16.11.2026 (Пн)
+Нажмите для выставления оценки">
+        
+        
+      </td><td class="grade-cell pair-end" data-stid="trud_5_s7" data-lkey="2026-11-16__2" title="Насатенко Сергей Викторович • 16.11.2026 (Пн) (2-й урок)
+Нажмите для выставления оценки">
+        
+        
+      </td><td class="grade-cell" data-stid="trud_5_s7" data-lkey="2026-11-23" title="Насатенко Сергей Викторович • 23.11.2026 (Пн)
+Отметка: 5">
+        <span class="g-chip g-5">5</span>
+        
+      </td><td class="grade-cell pair-end" data-stid="trud_5_s7" data-lkey="2026-11-23__2" title="Насатенко Сергей Викторович • 23.11.2026 (Пн) (2-й урок)
+Нажмите для выставления оценки">
+        
+        
+      </td><td class="grade-cell" data-stid="trud_5_s7" data-lkey="2026-11-30" title="Насатенко Сергей Викторович • 30.11.2026 (Пн)
+Отметка: 5">
+        <span class="g-chip g-5">5</span>
+        
+      </td><td class="grade-cell pair-end" data-stid="trud_5_s7" data-lkey="2026-11-30__2" title="Насатенко Сергей Викторович • 30.11.2026 (Пн) (2-й урок)
+Нажмите для выставления оценки">
+        
+        
+      </td><td class="grade-cell" data-stid="trud_5_s7" data-lkey="2026-12-07" title="Насатенко Сергей Викторович • 07.12.2026 (Пн)
+Нажмите для выставления оценки">
+        
+        
+      </td><td class="grade-cell pair-end" data-stid="trud_5_s7" data-lkey="2026-12-07__2" title="Насатенко Сергей Викторович • 07.12.2026 (Пн) (2-й урок)
+Нажмите для выставления оценки">
+        
+        
+      </td><td class="grade-cell" data-stid="trud_5_s7" data-lkey="2026-12-14" title="Насатенко Сергей Викторович • 14.12.2026 (Пн)
+Нажмите для выставления оценки">
+        
+        
+      </td><td class="grade-cell pair-end" data-stid="trud_5_s7" data-lkey="2026-12-14__2" title="Насатенко Сергей Викторович • 14.12.2026 (Пн) (2-й урок)
+Нажмите для выставления оценки">
+        
+        
+      </td><td class="grade-cell" data-stid="trud_5_s7" data-lkey="2026-12-21" title="Насатенко Сергей Викторович • 21.12.2026 (Пн)
+Нажмите для выставления оценки">
+        
+        
+      </td><td class="grade-cell pair-end" data-stid="trud_5_s7" data-lkey="2026-12-21__2" title="Насатенко Сергей Викторович • 21.12.2026 (Пн) (2-й урок)
+Нажмите для выставления оценки">
+        
+        
+      </td><td class="grade-cell" data-stid="trud_5_s7" data-lkey="2026-12-28" title="Насатенко Сергей Викторович • 28.12.2026 (Пн)
+Нажмите для выставления оценки">
+        
+        
+      </td><td class="grade-cell pair-end" data-stid="trud_5_s7" data-lkey="2026-12-28__2" title="Насатенко Сергей Викторович • 28.12.2026 (Пн) (2-й урок)
 Нажмите для выставления оценки">
         
         
@@ -1828,7 +2236,7 @@
       <td class="col-avg"><span class="avg-val avg-5">5.00</span></td>
       <td class="col-rec">5</td>
       <td class="col-fin">
-        <select class="final-select" data-finkey="q2_inf_6_s7">
+        <select class="final-select" data-finkey="q2_trud_5_s7">
           <option value="" selected="">—</option>
           <option value="5">5</option>
           <option value="4">4</option>
@@ -1842,26 +2250,74 @@
     </tr><tr>
       <td class="col-idx">8</td>
       <td class="col-name">
-        <div class="student-cell" data-stid="inf_6_s8" title="Запорожец Анна Павловна">
-          <span class="student-name-txt">Запорожец Анна Павловна</span>
+        <div class="student-cell" data-stid="trud_5_s8" title="Пахомов Владислав Денисович">
+          <span class="student-name-txt">Пахомов Владислав Денисович</span>
           <span class="student-icons">
             
             
           </span>
         </div>
-      </td><td class="grade-cell" data-stid="inf_6_s8" data-lkey="2026-11-10" title="Запорожец Анна Павловна • 10.11.2026 (Вт)
+      </td><td class="grade-cell" data-stid="trud_5_s8" data-lkey="2026-11-09" title="Пахомов Владислав Денисович • 09.11.2026 (Пн)
 Отметка: 5">
         <span class="g-chip g-5">5</span>
         
-      </td><td class="grade-cell" data-stid="inf_6_s8" data-lkey="2026-11-17" title="Запорожец Анна Павловна • 17.11.2026 (Вт)
+      </td><td class="grade-cell pair-end" data-stid="trud_5_s8" data-lkey="2026-11-09__2" title="Пахомов Владислав Денисович • 09.11.2026 (Пн) (2-й урок)
+Нажмите для выставления оценки">
+        
+        
+      </td><td class="grade-cell" data-stid="trud_5_s8" data-lkey="2026-11-16" title="Пахомов Владислав Денисович • 16.11.2026 (Пн)
 Отметка: 5">
         <span class="g-chip g-5">5</span>
         
-      </td><td class="grade-cell" data-stid="inf_6_s8" data-lkey="2026-11-24" title="Запорожец Анна Павловна • 24.11.2026 (Вт)
+      </td><td class="grade-cell pair-end" data-stid="trud_5_s8" data-lkey="2026-11-16__2" title="Пахомов Владислав Денисович • 16.11.2026 (Пн) (2-й урок)
+Нажмите для выставления оценки">
+        
+        
+      </td><td class="grade-cell" data-stid="trud_5_s8" data-lkey="2026-11-23" title="Пахомов Владислав Денисович • 23.11.2026 (Пн)
 Отметка: 5">
         <span class="g-chip g-5">5</span>
         
-      </td><td class="grade-cell" data-stid="inf_6_s8" data-lkey="2026-12-01" title="Запорожец Анна Павловна • 01.12.2026 (Вт)
+      </td><td class="grade-cell pair-end" data-stid="trud_5_s8" data-lkey="2026-11-23__2" title="Пахомов Владислав Денисович • 23.11.2026 (Пн) (2-й урок)
+Нажмите для выставления оценки">
+        
+        
+      </td><td class="grade-cell" data-stid="trud_5_s8" data-lkey="2026-11-30" title="Пахомов Владислав Денисович • 30.11.2026 (Пн)
+Отметка: 5">
+        <span class="g-chip g-5">5</span>
+        
+      </td><td class="grade-cell pair-end" data-stid="trud_5_s8" data-lkey="2026-11-30__2" title="Пахомов Владислав Денисович • 30.11.2026 (Пн) (2-й урок)
+Нажмите для выставления оценки">
+        
+        
+      </td><td class="grade-cell" data-stid="trud_5_s8" data-lkey="2026-12-07" title="Пахомов Владислав Денисович • 07.12.2026 (Пн)
+Нажмите для выставления оценки">
+        
+        
+      </td><td class="grade-cell pair-end" data-stid="trud_5_s8" data-lkey="2026-12-07__2" title="Пахомов Владислав Денисович • 07.12.2026 (Пн) (2-й урок)
+Нажмите для выставления оценки">
+        
+        
+      </td><td class="grade-cell" data-stid="trud_5_s8" data-lkey="2026-12-14" title="Пахомов Владислав Денисович • 14.12.2026 (Пн)
+Нажмите для выставления оценки">
+        
+        
+      </td><td class="grade-cell pair-end" data-stid="trud_5_s8" data-lkey="2026-12-14__2" title="Пахомов Владислав Денисович • 14.12.2026 (Пн) (2-й урок)
+Нажмите для выставления оценки">
+        
+        
+      </td><td class="grade-cell" data-stid="trud_5_s8" data-lkey="2026-12-21" title="Пахомов Владислав Денисович • 21.12.2026 (Пн)
+Нажмите для выставления оценки">
+        
+        
+      </td><td class="grade-cell pair-end" data-stid="trud_5_s8" data-lkey="2026-12-21__2" title="Пахомов Владислав Денисович • 21.12.2026 (Пн) (2-й урок)
+Нажмите для выставления оценки">
+        
+        
+      </td><td class="grade-cell" data-stid="trud_5_s8" data-lkey="2026-12-28" title="Пахомов Владислав Денисович • 28.12.2026 (Пн)
+Нажмите для выставления оценки">
+        
+        
+      </td><td class="grade-cell pair-end" data-stid="trud_5_s8" data-lkey="2026-12-28__2" title="Пахомов Владислав Денисович • 28.12.2026 (Пн) (2-й урок)
 Нажмите для выставления оценки">
         
         
@@ -1869,7 +2325,7 @@
       <td class="col-avg"><span class="avg-val avg-5">5.00</span></td>
       <td class="col-rec">5</td>
       <td class="col-fin">
-        <select class="final-select" data-finkey="q2_inf_6_s8">
+        <select class="final-select" data-finkey="q2_trud_5_s8">
           <option value="" selected="">—</option>
           <option value="5">5</option>
           <option value="4">4</option>
@@ -1883,34 +2339,82 @@
     </tr><tr>
       <td class="col-idx">9</td>
       <td class="col-name">
-        <div class="student-cell" data-stid="inf_6_s9" title="Киселев Даниил Дмитриевич">
-          <span class="student-name-txt">Киселев Даниил Дмитриевич</span>
+        <div class="student-cell" data-stid="trud_5_s9" title="Хань Святослав Романович">
+          <span class="student-name-txt">Хань Святослав Романович</span>
           <span class="student-icons">
             
             
           </span>
         </div>
-      </td><td class="grade-cell" data-stid="inf_6_s9" data-lkey="2026-11-10" title="Киселев Даниил Дмитриевич • 10.11.2026 (Вт)
+      </td><td class="grade-cell" data-stid="trud_5_s9" data-lkey="2026-11-09" title="Хань Святослав Романович • 09.11.2026 (Пн)
 Нажмите для выставления оценки">
         
         
-      </td><td class="grade-cell" data-stid="inf_6_s9" data-lkey="2026-11-17" title="Киселев Даниил Дмитриевич • 17.11.2026 (Вт)
+      </td><td class="grade-cell pair-end" data-stid="trud_5_s9" data-lkey="2026-11-09__2" title="Хань Святослав Романович • 09.11.2026 (Пн) (2-й урок)
 Нажмите для выставления оценки">
         
         
-      </td><td class="grade-cell" data-stid="inf_6_s9" data-lkey="2026-11-24" title="Киселев Даниил Дмитриевич • 24.11.2026 (Вт)
+      </td><td class="grade-cell" data-stid="trud_5_s9" data-lkey="2026-11-16" title="Хань Святослав Романович • 16.11.2026 (Пн)
+Отметка: 4">
+        <span class="g-chip g-4">4</span>
+        
+      </td><td class="grade-cell pair-end" data-stid="trud_5_s9" data-lkey="2026-11-16__2" title="Хань Святослав Романович • 16.11.2026 (Пн) (2-й урок)
 Нажмите для выставления оценки">
         
         
-      </td><td class="grade-cell" data-stid="inf_6_s9" data-lkey="2026-12-01" title="Киселев Даниил Дмитриевич • 01.12.2026 (Вт)
+      </td><td class="grade-cell" data-stid="trud_5_s9" data-lkey="2026-11-23" title="Хань Святослав Романович • 23.11.2026 (Пн)
+Нажмите для выставления оценки">
+        
+        
+      </td><td class="grade-cell pair-end" data-stid="trud_5_s9" data-lkey="2026-11-23__2" title="Хань Святослав Романович • 23.11.2026 (Пн) (2-й урок)
+Нажмите для выставления оценки">
+        
+        
+      </td><td class="grade-cell" data-stid="trud_5_s9" data-lkey="2026-11-30" title="Хань Святослав Романович • 30.11.2026 (Пн)
+Нажмите для выставления оценки">
+        
+        
+      </td><td class="grade-cell pair-end" data-stid="trud_5_s9" data-lkey="2026-11-30__2" title="Хань Святослав Романович • 30.11.2026 (Пн) (2-й урок)
+Нажмите для выставления оценки">
+        
+        
+      </td><td class="grade-cell" data-stid="trud_5_s9" data-lkey="2026-12-07" title="Хань Святослав Романович • 07.12.2026 (Пн)
+Нажмите для выставления оценки">
+        
+        
+      </td><td class="grade-cell pair-end" data-stid="trud_5_s9" data-lkey="2026-12-07__2" title="Хань Святослав Романович • 07.12.2026 (Пн) (2-й урок)
+Нажмите для выставления оценки">
+        
+        
+      </td><td class="grade-cell" data-stid="trud_5_s9" data-lkey="2026-12-14" title="Хань Святослав Романович • 14.12.2026 (Пн)
+Нажмите для выставления оценки">
+        
+        
+      </td><td class="grade-cell pair-end" data-stid="trud_5_s9" data-lkey="2026-12-14__2" title="Хань Святослав Романович • 14.12.2026 (Пн) (2-й урок)
+Нажмите для выставления оценки">
+        
+        
+      </td><td class="grade-cell" data-stid="trud_5_s9" data-lkey="2026-12-21" title="Хань Святослав Романович • 21.12.2026 (Пн)
+Нажмите для выставления оценки">
+        
+        
+      </td><td class="grade-cell pair-end" data-stid="trud_5_s9" data-lkey="2026-12-21__2" title="Хань Святослав Романович • 21.12.2026 (Пн) (2-й урок)
+Нажмите для выставления оценки">
+        
+        
+      </td><td class="grade-cell" data-stid="trud_5_s9" data-lkey="2026-12-28" title="Хань Святослав Романович • 28.12.2026 (Пн)
+Нажмите для выставления оценки">
+        
+        
+      </td><td class="grade-cell pair-end" data-stid="trud_5_s9" data-lkey="2026-12-28__2" title="Хань Святослав Романович • 28.12.2026 (Пн) (2-й урок)
 Нажмите для выставления оценки">
         
         
       </td>
-      <td class="col-avg"><span class="avg-val ">—</span></td>
-      <td class="col-rec">—</td>
+      <td class="col-avg"><span class="avg-val avg-4">4.00</span></td>
+      <td class="col-rec">4</td>
       <td class="col-fin">
-        <select class="final-select" data-finkey="q2_inf_6_s9">
+        <select class="final-select" data-finkey="q2_trud_5_s9">
           <option value="" selected="">—</option>
           <option value="5">5</option>
           <option value="4">4</option>
@@ -1924,34 +2428,82 @@
     </tr><tr>
       <td class="col-idx">10</td>
       <td class="col-name">
-        <div class="student-cell" data-stid="inf_6_s10" title="Крещук Андрей Максимович">
-          <span class="student-name-txt">Крещук Андрей Максимович</span>
+        <div class="student-cell" data-stid="trud_5_s10" title="Финагин Артем Константинович">
+          <span class="student-name-txt">Финагин Артем Константинович</span>
           <span class="student-icons">
             
             
           </span>
         </div>
-      </td><td class="grade-cell" data-stid="inf_6_s10" data-lkey="2026-11-10" title="Крещук Андрей Максимович • 10.11.2026 (Вт)
+      </td><td class="grade-cell" data-stid="trud_5_s10" data-lkey="2026-11-09" title="Финагин Артем Константинович • 09.11.2026 (Пн)
 Нажмите для выставления оценки">
         
         
-      </td><td class="grade-cell" data-stid="inf_6_s10" data-lkey="2026-11-17" title="Крещук Андрей Максимович • 17.11.2026 (Вт)
+      </td><td class="grade-cell pair-end" data-stid="trud_5_s10" data-lkey="2026-11-09__2" title="Финагин Артем Константинович • 09.11.2026 (Пн) (2-й урок)
 Нажмите для выставления оценки">
         
         
-      </td><td class="grade-cell" data-stid="inf_6_s10" data-lkey="2026-11-24" title="Крещук Андрей Максимович • 24.11.2026 (Вт)
+      </td><td class="grade-cell" data-stid="trud_5_s10" data-lkey="2026-11-16" title="Финагин Артем Константинович • 16.11.2026 (Пн)
+Отметка: 5">
+        <span class="g-chip g-5">5</span>
+        
+      </td><td class="grade-cell pair-end" data-stid="trud_5_s10" data-lkey="2026-11-16__2" title="Финагин Артем Константинович • 16.11.2026 (Пн) (2-й урок)
 Нажмите для выставления оценки">
         
         
-      </td><td class="grade-cell" data-stid="inf_6_s10" data-lkey="2026-12-01" title="Крещук Андрей Максимович • 01.12.2026 (Вт)
+      </td><td class="grade-cell" data-stid="trud_5_s10" data-lkey="2026-11-23" title="Финагин Артем Константинович • 23.11.2026 (Пн)
+Нажмите для выставления оценки">
+        
+        
+      </td><td class="grade-cell pair-end" data-stid="trud_5_s10" data-lkey="2026-11-23__2" title="Финагин Артем Константинович • 23.11.2026 (Пн) (2-й урок)
+Нажмите для выставления оценки">
+        
+        
+      </td><td class="grade-cell" data-stid="trud_5_s10" data-lkey="2026-11-30" title="Финагин Артем Константинович • 30.11.2026 (Пн)
+Отметка: 5">
+        <span class="g-chip g-5">5</span>
+        
+      </td><td class="grade-cell pair-end" data-stid="trud_5_s10" data-lkey="2026-11-30__2" title="Финагин Артем Константинович • 30.11.2026 (Пн) (2-й урок)
+Нажмите для выставления оценки">
+        
+        
+      </td><td class="grade-cell" data-stid="trud_5_s10" data-lkey="2026-12-07" title="Финагин Артем Константинович • 07.12.2026 (Пн)
+Нажмите для выставления оценки">
+        
+        
+      </td><td class="grade-cell pair-end" data-stid="trud_5_s10" data-lkey="2026-12-07__2" title="Финагин Артем Константинович • 07.12.2026 (Пн) (2-й урок)
+Нажмите для выставления оценки">
+        
+        
+      </td><td class="grade-cell" data-stid="trud_5_s10" data-lkey="2026-12-14" title="Финагин Артем Константинович • 14.12.2026 (Пн)
+Нажмите для выставления оценки">
+        
+        
+      </td><td class="grade-cell pair-end" data-stid="trud_5_s10" data-lkey="2026-12-14__2" title="Финагин Артем Константинович • 14.12.2026 (Пн) (2-й урок)
+Нажмите для выставления оценки">
+        
+        
+      </td><td class="grade-cell" data-stid="trud_5_s10" data-lkey="2026-12-21" title="Финагин Артем Константинович • 21.12.2026 (Пн)
+Нажмите для выставления оценки">
+        
+        
+      </td><td class="grade-cell pair-end" data-stid="trud_5_s10" data-lkey="2026-12-21__2" title="Финагин Артем Константинович • 21.12.2026 (Пн) (2-й урок)
+Нажмите для выставления оценки">
+        
+        
+      </td><td class="grade-cell" data-stid="trud_5_s10" data-lkey="2026-12-28" title="Финагин Артем Константинович • 28.12.2026 (Пн)
+Нажмите для выставления оценки">
+        
+        
+      </td><td class="grade-cell pair-end" data-stid="trud_5_s10" data-lkey="2026-12-28__2" title="Финагин Артем Константинович • 28.12.2026 (Пн) (2-й урок)
 Нажмите для выставления оценки">
         
         
       </td>
-      <td class="col-avg"><span class="avg-val ">—</span></td>
-      <td class="col-rec">—</td>
+      <td class="col-avg"><span class="avg-val avg-5">5.00</span></td>
+      <td class="col-rec">5</td>
       <td class="col-fin">
-        <select class="final-select" data-finkey="q2_inf_6_s10">
+        <select class="final-select" data-finkey="q2_trud_5_s10">
           <option value="" selected="">—</option>
           <option value="5">5</option>
           <option value="4">4</option>
@@ -1965,190 +2517,74 @@
     </tr><tr>
       <td class="col-idx">11</td>
       <td class="col-name">
-        <div class="student-cell" data-stid="inf_6_s11" title="Куровский Илья Дмитриевич">
-          <span class="student-name-txt">Куровский Илья Дмитриевич</span>
+        <div class="student-cell" data-stid="trud_5_s11" title="Чолария Кира Романовна">
+          <span class="student-name-txt">Чолария Кира Романовна</span>
           <span class="student-icons">
             
             
           </span>
         </div>
-      </td><td class="grade-cell" data-stid="inf_6_s11" data-lkey="2026-11-10" title="Куровский Илья Дмитриевич • 10.11.2026 (Вт)
+      </td><td class="grade-cell" data-stid="trud_5_s11" data-lkey="2026-11-09" title="Чолария Кира Романовна • 09.11.2026 (Пн)
 Отметка: 5">
         <span class="g-chip g-5">5</span>
         
-      </td><td class="grade-cell" data-stid="inf_6_s11" data-lkey="2026-11-17" title="Куровский Илья Дмитриевич • 17.11.2026 (Вт)
+      </td><td class="grade-cell pair-end" data-stid="trud_5_s11" data-lkey="2026-11-09__2" title="Чолария Кира Романовна • 09.11.2026 (Пн) (2-й урок)
+Нажмите для выставления оценки">
+        
+        
+      </td><td class="grade-cell" data-stid="trud_5_s11" data-lkey="2026-11-16" title="Чолария Кира Романовна • 16.11.2026 (Пн)
 Отметка: 5">
         <span class="g-chip g-5">5</span>
         
-      </td><td class="grade-cell" data-stid="inf_6_s11" data-lkey="2026-11-24" title="Куровский Илья Дмитриевич • 24.11.2026 (Вт)
-Отметка: 5">
-        <span class="g-chip g-5">5</span>
-        
-      </td><td class="grade-cell" data-stid="inf_6_s11" data-lkey="2026-12-01" title="Куровский Илья Дмитриевич • 01.12.2026 (Вт)
-Отметка: 5">
-        <span class="g-chip g-5">5</span>
-        
-      </td>
-      <td class="col-avg"><span class="avg-val avg-5">5.00</span></td>
-      <td class="col-rec">5</td>
-      <td class="col-fin">
-        <select class="final-select" data-finkey="q2_inf_6_s11">
-          <option value="" selected="">—</option>
-          <option value="5">5</option>
-          <option value="4">4</option>
-          <option value="3">3</option>
-          <option value="2">2</option>
-          <option value="зач">зач</option>
-          <option value="н/а">н/а</option>
-        </select>
-      </td>
-      <td class="col-stat">0 / 0</td>
-    </tr><tr>
-      <td class="col-idx">12</td>
-      <td class="col-name">
-        <div class="student-cell" data-stid="inf_6_s12" title="Малеев Даниил Денисович">
-          <span class="student-name-txt">Малеев Даниил Денисович</span>
-          <span class="student-icons">
-            
-            
-          </span>
-        </div>
-      </td><td class="grade-cell" data-stid="inf_6_s12" data-lkey="2026-11-10" title="Малеев Даниил Денисович • 10.11.2026 (Вт)
+      </td><td class="grade-cell pair-end" data-stid="trud_5_s11" data-lkey="2026-11-16__2" title="Чолария Кира Романовна • 16.11.2026 (Пн) (2-й урок)
 Нажмите для выставления оценки">
         
         
-      </td><td class="grade-cell" data-stid="inf_6_s12" data-lkey="2026-11-17" title="Малеев Даниил Денисович • 17.11.2026 (Вт)
+      </td><td class="grade-cell" data-stid="trud_5_s11" data-lkey="2026-11-23" title="Чолария Кира Романовна • 23.11.2026 (Пн)
 Нажмите для выставления оценки">
         
         
-      </td><td class="grade-cell" data-stid="inf_6_s12" data-lkey="2026-11-24" title="Малеев Даниил Денисович • 24.11.2026 (Вт)
+      </td><td class="grade-cell pair-end" data-stid="trud_5_s11" data-lkey="2026-11-23__2" title="Чолария Кира Романовна • 23.11.2026 (Пн) (2-й урок)
 Нажмите для выставления оценки">
         
         
-      </td><td class="grade-cell" data-stid="inf_6_s12" data-lkey="2026-12-01" title="Малеев Даниил Денисович • 01.12.2026 (Вт)
+      </td><td class="grade-cell" data-stid="trud_5_s11" data-lkey="2026-11-30" title="Чолария Кира Романовна • 30.11.2026 (Пн)
 Нажмите для выставления оценки">
         
         
-      </td>
-      <td class="col-avg"><span class="avg-val ">—</span></td>
-      <td class="col-rec">—</td>
-      <td class="col-fin">
-        <select class="final-select" data-finkey="q2_inf_6_s12">
-          <option value="" selected="">—</option>
-          <option value="5">5</option>
-          <option value="4">4</option>
-          <option value="3">3</option>
-          <option value="2">2</option>
-          <option value="зач">зач</option>
-          <option value="н/а">н/а</option>
-        </select>
-      </td>
-      <td class="col-stat">0 / 0</td>
-    </tr><tr>
-      <td class="col-idx">13</td>
-      <td class="col-name">
-        <div class="student-cell" data-stid="inf_6_s13" title="Олейник Илья Витальевич">
-          <span class="student-name-txt">Олейник Илья Витальевич</span>
-          <span class="student-icons">
-            
-            
-          </span>
-        </div>
-      </td><td class="grade-cell" data-stid="inf_6_s13" data-lkey="2026-11-10" title="Олейник Илья Витальевич • 10.11.2026 (Вт)
+      </td><td class="grade-cell pair-end" data-stid="trud_5_s11" data-lkey="2026-11-30__2" title="Чолария Кира Романовна • 30.11.2026 (Пн) (2-й урок)
 Нажмите для выставления оценки">
         
         
-      </td><td class="grade-cell" data-stid="inf_6_s13" data-lkey="2026-11-17" title="Олейник Илья Витальевич • 17.11.2026 (Вт)
+      </td><td class="grade-cell" data-stid="trud_5_s11" data-lkey="2026-12-07" title="Чолария Кира Романовна • 07.12.2026 (Пн)
 Нажмите для выставления оценки">
         
         
-      </td><td class="grade-cell" data-stid="inf_6_s13" data-lkey="2026-11-24" title="Олейник Илья Витальевич • 24.11.2026 (Вт)
+      </td><td class="grade-cell pair-end" data-stid="trud_5_s11" data-lkey="2026-12-07__2" title="Чолария Кира Романовна • 07.12.2026 (Пн) (2-й урок)
 Нажмите для выставления оценки">
         
         
-      </td><td class="grade-cell" data-stid="inf_6_s13" data-lkey="2026-12-01" title="Олейник Илья Витальевич • 01.12.2026 (Вт)
+      </td><td class="grade-cell" data-stid="trud_5_s11" data-lkey="2026-12-14" title="Чолария Кира Романовна • 14.12.2026 (Пн)
 Нажмите для выставления оценки">
         
         
-      </td>
-      <td class="col-avg"><span class="avg-val ">—</span></td>
-      <td class="col-rec">—</td>
-      <td class="col-fin">
-        <select class="final-select" data-finkey="q2_inf_6_s13">
-          <option value="" selected="">—</option>
-          <option value="5">5</option>
-          <option value="4">4</option>
-          <option value="3">3</option>
-          <option value="2">2</option>
-          <option value="зач">зач</option>
-          <option value="н/а">н/а</option>
-        </select>
-      </td>
-      <td class="col-stat">0 / 0</td>
-    </tr><tr>
-      <td class="col-idx">14</td>
-      <td class="col-name">
-        <div class="student-cell" data-stid="inf_6_s14" title="Свитюха Дмитрий Сергеевич">
-          <span class="student-name-txt">Свитюха Дмитрий Сергеевич</span>
-          <span class="student-icons">
-            
-            
-          </span>
-        </div>
-      </td><td class="grade-cell" data-stid="inf_6_s14" data-lkey="2026-11-10" title="Свитюха Дмитрий Сергеевич • 10.11.2026 (Вт)
+      </td><td class="grade-cell pair-end" data-stid="trud_5_s11" data-lkey="2026-12-14__2" title="Чолария Кира Романовна • 14.12.2026 (Пн) (2-й урок)
 Нажмите для выставления оценки">
         
         
-      </td><td class="grade-cell" data-stid="inf_6_s14" data-lkey="2026-11-17" title="Свитюха Дмитрий Сергеевич • 17.11.2026 (Вт)
+      </td><td class="grade-cell" data-stid="trud_5_s11" data-lkey="2026-12-21" title="Чолария Кира Романовна • 21.12.2026 (Пн)
 Нажмите для выставления оценки">
         
         
-      </td><td class="grade-cell" data-stid="inf_6_s14" data-lkey="2026-11-24" title="Свитюха Дмитрий Сергеевич • 24.11.2026 (Вт)
+      </td><td class="grade-cell pair-end" data-stid="trud_5_s11" data-lkey="2026-12-21__2" title="Чолария Кира Романовна • 21.12.2026 (Пн) (2-й урок)
 Нажмите для выставления оценки">
         
         
-      </td><td class="grade-cell" data-stid="inf_6_s14" data-lkey="2026-12-01" title="Свитюха Дмитрий Сергеевич • 01.12.2026 (Вт)
+      </td><td class="grade-cell" data-stid="trud_5_s11" data-lkey="2026-12-28" title="Чолария Кира Романовна • 28.12.2026 (Пн)
 Нажмите для выставления оценки">
         
         
-      </td>
-      <td class="col-avg"><span class="avg-val ">—</span></td>
-      <td class="col-rec">—</td>
-      <td class="col-fin">
-        <select class="final-select" data-finkey="q2_inf_6_s14">
-          <option value="" selected="">—</option>
-          <option value="5">5</option>
-          <option value="4">4</option>
-          <option value="3">3</option>
-          <option value="2">2</option>
-          <option value="зач">зач</option>
-          <option value="н/а">н/а</option>
-        </select>
-      </td>
-      <td class="col-stat">0 / 0</td>
-    </tr><tr>
-      <td class="col-idx">15</td>
-      <td class="col-name">
-        <div class="student-cell" data-stid="inf_6_s15" title="Смоловой Иван Сергеевич">
-          <span class="student-name-txt">Смоловой Иван Сергеевич</span>
-          <span class="student-icons">
-            
-            
-          </span>
-        </div>
-      </td><td class="grade-cell" data-stid="inf_6_s15" data-lkey="2026-11-10" title="Смоловой Иван Сергеевич • 10.11.2026 (Вт)
-Отметка: 5">
-        <span class="g-chip g-5">5</span>
-        
-      </td><td class="grade-cell" data-stid="inf_6_s15" data-lkey="2026-11-17" title="Смоловой Иван Сергеевич • 17.11.2026 (Вт)
-Отметка: 5">
-        <span class="g-chip g-5">5</span>
-        
-      </td><td class="grade-cell" data-stid="inf_6_s15" data-lkey="2026-11-24" title="Смоловой Иван Сергеевич • 24.11.2026 (Вт)
-Нажмите для выставления оценки">
-        
-        
-      </td><td class="grade-cell" data-stid="inf_6_s15" data-lkey="2026-12-01" title="Смоловой Иван Сергеевич • 01.12.2026 (Вт)
+      </td><td class="grade-cell pair-end" data-stid="trud_5_s11" data-lkey="2026-12-28__2" title="Чолария Кира Романовна • 28.12.2026 (Пн) (2-й урок)
 Нажмите для выставления оценки">
         
         
@@ -2156,171 +2592,7 @@
       <td class="col-avg"><span class="avg-val avg-5">5.00</span></td>
       <td class="col-rec">5</td>
       <td class="col-fin">
-        <select class="final-select" data-finkey="q2_inf_6_s15">
-          <option value="" selected="">—</option>
-          <option value="5">5</option>
-          <option value="4">4</option>
-          <option value="3">3</option>
-          <option value="2">2</option>
-          <option value="зач">зач</option>
-          <option value="н/а">н/а</option>
-        </select>
-      </td>
-      <td class="col-stat">0 / 0</td>
-    </tr><tr>
-      <td class="col-idx">16</td>
-      <td class="col-name">
-        <div class="student-cell" data-stid="inf_6_s16" title="СудилОвский Макар Андреевич">
-          <span class="student-name-txt">СудилОвский Макар Андреевич</span>
-          <span class="student-icons">
-            
-            
-          </span>
-        </div>
-      </td><td class="grade-cell" data-stid="inf_6_s16" data-lkey="2026-11-10" title="СудилОвский Макар Андреевич • 10.11.2026 (Вт)
-Нажмите для выставления оценки">
-        
-        
-      </td><td class="grade-cell" data-stid="inf_6_s16" data-lkey="2026-11-17" title="СудилОвский Макар Андреевич • 17.11.2026 (Вт)
-Нажмите для выставления оценки">
-        
-        
-      </td><td class="grade-cell" data-stid="inf_6_s16" data-lkey="2026-11-24" title="СудилОвский Макар Андреевич • 24.11.2026 (Вт)
-Нажмите для выставления оценки">
-        
-        
-      </td><td class="grade-cell" data-stid="inf_6_s16" data-lkey="2026-12-01" title="СудилОвский Макар Андреевич • 01.12.2026 (Вт)
-Нажмите для выставления оценки">
-        
-        
-      </td>
-      <td class="col-avg"><span class="avg-val ">—</span></td>
-      <td class="col-rec">—</td>
-      <td class="col-fin">
-        <select class="final-select" data-finkey="q2_inf_6_s16">
-          <option value="" selected="">—</option>
-          <option value="5">5</option>
-          <option value="4">4</option>
-          <option value="3">3</option>
-          <option value="2">2</option>
-          <option value="зач">зач</option>
-          <option value="н/а">н/а</option>
-        </select>
-      </td>
-      <td class="col-stat">0 / 0</td>
-    </tr><tr>
-      <td class="col-idx">17</td>
-      <td class="col-name">
-        <div class="student-cell" data-stid="inf_6_s17" title="Тишкина Милана Алексевна">
-          <span class="student-name-txt">Тишкина Милана Алексевна</span>
-          <span class="student-icons">
-            
-            
-          </span>
-        </div>
-      </td><td class="grade-cell" data-stid="inf_6_s17" data-lkey="2026-11-10" title="Тишкина Милана Алексевна • 10.11.2026 (Вт)
-Нажмите для выставления оценки">
-        
-        
-      </td><td class="grade-cell" data-stid="inf_6_s17" data-lkey="2026-11-17" title="Тишкина Милана Алексевна • 17.11.2026 (Вт)
-Нажмите для выставления оценки">
-        
-        
-      </td><td class="grade-cell" data-stid="inf_6_s17" data-lkey="2026-11-24" title="Тишкина Милана Алексевна • 24.11.2026 (Вт)
-Нажмите для выставления оценки">
-        
-        
-      </td><td class="grade-cell" data-stid="inf_6_s17" data-lkey="2026-12-01" title="Тишкина Милана Алексевна • 01.12.2026 (Вт)
-Нажмите для выставления оценки">
-        
-        
-      </td>
-      <td class="col-avg"><span class="avg-val ">—</span></td>
-      <td class="col-rec">—</td>
-      <td class="col-fin">
-        <select class="final-select" data-finkey="q2_inf_6_s17">
-          <option value="" selected="">—</option>
-          <option value="5">5</option>
-          <option value="4">4</option>
-          <option value="3">3</option>
-          <option value="2">2</option>
-          <option value="зач">зач</option>
-          <option value="н/а">н/а</option>
-        </select>
-      </td>
-      <td class="col-stat">0 / 0</td>
-    </tr><tr>
-      <td class="col-idx">18</td>
-      <td class="col-name">
-        <div class="student-cell" data-stid="inf_6_s18" title="Шведова Анастасия Васильевна">
-          <span class="student-name-txt">Шведова Анастасия Васильевна</span>
-          <span class="student-icons">
-            
-            
-          </span>
-        </div>
-      </td><td class="grade-cell selected-cell" data-stid="inf_6_s18" data-lkey="2026-11-10" title="Шведова Анастасия Васильевна • 10.11.2026 (Вт)
-Отметка: 5">
-        <span class="g-chip g-5">5</span>
-        
-      </td><td class="grade-cell" data-stid="inf_6_s18" data-lkey="2026-11-17" title="Шведова Анастасия Васильевна • 17.11.2026 (Вт)
-Отметка: 5">
-        <span class="g-chip g-5">5</span>
-        
-      </td><td class="grade-cell" data-stid="inf_6_s18" data-lkey="2026-11-24" title="Шведова Анастасия Васильевна • 24.11.2026 (Вт)
-Отметка: 5">
-        <span class="g-chip g-5">5</span>
-        
-      </td><td class="grade-cell" data-stid="inf_6_s18" data-lkey="2026-12-01" title="Шведова Анастасия Васильевна • 01.12.2026 (Вт)
-Нажмите для выставления оценки">
-        
-        
-      </td>
-      <td class="col-avg"><span class="avg-val avg-5">5.00</span></td>
-      <td class="col-rec">5</td>
-      <td class="col-fin">
-        <select class="final-select" data-finkey="q2_inf_6_s18">
-          <option value="" selected="">—</option>
-          <option value="5">5</option>
-          <option value="4">4</option>
-          <option value="3">3</option>
-          <option value="2">2</option>
-          <option value="зач">зач</option>
-          <option value="н/а">н/а</option>
-        </select>
-      </td>
-      <td class="col-stat">0 / 0</td>
-    </tr><tr>
-      <td class="col-idx">19</td>
-      <td class="col-name">
-        <div class="student-cell" data-stid="inf_6_s19" title="Финагина Анастасия Дмитриевна">
-          <span class="student-name-txt">Финагина Анастасия Дмитриевна</span>
-          <span class="student-icons">
-            
-            
-          </span>
-        </div>
-      </td><td class="grade-cell" data-stid="inf_6_s19" data-lkey="2026-11-10" title="Финагина Анастасия Дмитриевна • 10.11.2026 (Вт)
-Нажмите для выставления оценки">
-        
-        
-      </td><td class="grade-cell" data-stid="inf_6_s19" data-lkey="2026-11-17" title="Финагина Анастасия Дмитриевна • 17.11.2026 (Вт)
-Нажмите для выставления оценки">
-        
-        
-      </td><td class="grade-cell" data-stid="inf_6_s19" data-lkey="2026-11-24" title="Финагина Анастасия Дмитриевна • 24.11.2026 (Вт)
-Нажмите для выставления оценки">
-        
-        
-      </td><td class="grade-cell" data-stid="inf_6_s19" data-lkey="2026-12-01" title="Финагина Анастасия Дмитриевна • 01.12.2026 (Вт)
-Нажмите для выставления оценки">
-        
-        
-      </td>
-      <td class="col-avg"><span class="avg-val ">—</span></td>
-      <td class="col-rec">—</td>
-      <td class="col-fin">
-        <select class="final-select" data-finkey="q2_inf_6_s19">
+        <select class="final-select" data-finkey="q2_trud_5_s11">
           <option value="" selected="">—</option>
           <option value="5">5</option>
           <option value="4">4</option>
